@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen Harvest — arcade</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05071a; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas {
+    width: min(96vw, 1152px);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #0a0e24;
+    border: 2px solid #2b3a7d;
+    border-radius: 8px;
+    box-shadow: 0 0 42px rgba(77, 232, 255, 0.22);
+    cursor: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="540"></canvas>
+<script src="src/config.js"></script>
+<script src="src/rng.js"></script>
+<script src="src/input.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/world.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
